@@ -4,3 +4,5 @@ numpy
 scikit-learn
 # needed only for the real ALASKA2 pipeline (dataset.py JPEG loading), not demo.py
 pillow
+gradio
+streamlit
